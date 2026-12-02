@@ -120,7 +120,7 @@ When George Fox was committed to Derby prison in 1650,
 after preaching in the steeple-house at "`a great
 lecture,`" the mittimus states his offence was,
 for "`uttering and broaching of divers blasphemous opinions.`"
-In 1659, Gilbert Latey went to Duustan`'s steeple-house in the west,
+In 1659, Gilbert Latey went to Dunstan`'s steeple-house in the west,
 where the noted Dr. Manton preached.
 At the conclusion of the sermon,
 Gilbert Latey addressed the assembly relative to some errors in Manton`'s sermon,
@@ -225,11 +225,11 @@ for striking me in the church (as they called it); but I forgave him,
 and would not appear against him.
 
 In the beginning of this year 1652 great rage got up in priests and people,
-and in some of the magistrates of the West-Biding of Yorkshire,
+and in some of the magistrates of the West-Riding of Yorkshire,
 against the truth and Friends;
 insomuch that the priest of Warmsworth procured a
 warrant from the justices against me and Thomas Aldam,
-to be executed in any part of the West-Biding of Yorkshire.
+to be executed in any part of the West-Riding of Yorkshire.
 At the same time I had a vision of a bear and two great mastiff dogs;
 that I should pass by them, and they should do me no hurt; and it proved so:
 for the constable took Thomas Aldam and carried him to York.
@@ -580,7 +580,7 @@ as the clergy generally were.`"--Burnet`'s _Own Times._]
 
 Now there were many old people, who went into the chapel and looked out at the windows,
 thinking it a strange thing to see a man preach on a hill, and not in their church,
-as they called it; whereupon I was moved to open to the people, that the steeple-house,
+as they called it; whereupon "`I was moved to open to the people, that the steeple-house,
 and the ground whereon it stood, were no more holy than that mountain;
 and that those temples, which they called the dreadful houses of God,
 were not set up by the command of God and of Christ; nor their priests called,
@@ -970,7 +970,7 @@ as the prophet described them to the people of old that were out of truth.
 I opened to them how some were in the nature of dogs and swine, biting and rending;
 some in the nature of briars, thistles, and thorns;
 some like the owls and dragons in the night; some like wild asses and horses,
-snuffing up the wind; and some like mountains and rooks, and crooked and rough ways.
+snuffing up the wind; and some like mountains and rocks, and crooked and rough ways.
 Wherefore I exhorted them to read these things within, in their own natures,
 as well as without; and that, when they read without of the wandering stars,
 they should look within, and see how they wandered from the bright and morning star.
@@ -1241,7 +1241,8 @@ he with his walking rule-staff gave me a blow with all his might,
 just over the back of my hand, as it was stretched out;
 with which blow my hand was so bruised, and my arm so benumbed,
 that I could not draw it unto me again; so that some of the people cried out,
-"`he hath spoiled his hand forever having the use of it any more.`"
+// lint-disable join-words "for ever"
+"`he hath spoiled his hand for ever having the use of it any more.`"
 But I looked at it in the love of God (for I was in the love of God to them all,
 that had persecuted me), and after a while the Lord`'s power sprang through me again,
 and through my hand and arm, so that in a moment I recovered strength in my hand and arm,
@@ -1282,10 +1283,10 @@ that within half a year we should be all put down and gone.^
 footnote:[The priests reckoned wrong in this, for, as Sewell justly observed,
 it fared with the early Friends as with trees, which grow best when most lopped.
 "`Duris ut ilex tonsa bipennibus, per damna, per caedes, ab ipso,
-ducit opes aninumque ferre.`"
+ducit opes animumque ferro.`"
 `    "`As by the lopping axe, the sturdy oak
      Improves her shade, and thrives beneath the stroke;
-     the`' present loss and wounds severe she feel,
+     Tho`' present loss and wounds severe she feel,
      She draws fresh vigour from the invading steel.`" `]
 About two weeks after this I went into Walney island, and James Nayler went with me.
 We stayed one night at a little town on this side, called Cockan,
@@ -1309,7 +1310,7 @@ but they laid at me again, and knocked me down, and stunned me.
 When I came to myself,
 I looked up and saw James Lancaster`'s wife throwing stones at my face,
 and her husband James Lancaster was lying over me,
-to keep the blows and the stones off one.
+to keep the blows and the stones off me.
 For the people had persuaded James Lancaster`'s wife that I had bewitched her husband;
 and had promised her, that if she would let them know when I came thither,
 they would be my death.
@@ -1633,7 +1634,7 @@ but that he would offer up all his estate, and his body also, for me.
 Thus he stopped the judge; and the Lord`'s power came over all;
 so that the priests and justices could not get their envy executed.
 That same night I came into Lancaster, it being the assize time,
-and hearing of a warrant to he given out against me,
+and hearing of a warrant to be given out against me,
 I judged it better to show myself openly, than for my adversaries to seek me.
 So I went to Judge Fell`'s and Colonel West`'s chambers.
 As soon as I came in they smiled on me; and Colonel West said,
