@@ -686,7 +686,7 @@ But I have more love to the king for his eternal good and welfare than any of yo
 Then they asked me, "`whether I had heard of the plot?`"
 and I said, "`yes, I had heard of it.`"
 They asked me, how I had heard of it, and whom I knew in it?
-I told them, I had heard of it through the highsheriff of Yorkshire,
+I told them, I had heard of it through the high-sheriff of Yorkshire,
 who had told Dr. Hodgson that there was a plot in the north;
 that was the way I heard of it; but I never heard of any such thing in the south,
 nor till I came into the north.
@@ -1564,11 +1564,16 @@ that by it all may be ordered to His glory.
 
 "`This is from them that love all your souls, and seek your eternal good.`"
 
+--
+
 [.offset]
 Being now a prisoner in Lancaster castle,
 a deep sense came upon me of a day of sore trial and exercise that was come
 and coming upon all who had been in high profession of religion;
 and I was moved to give forth the following paper as a warning to such:--
+
+[.embedded-content-document.paper]
+--
 
 "`Now is the day that every one`'s faith and love to God and Christ will be tried;
 they who are redeemed out of the earth, and they who are in the earth,
@@ -2083,7 +2088,7 @@ but he appears to have been a faithful labourer in his day.
 Ambrose Rigge, in the _Account of his Life,_ states,
 "`A fellow-labourer was prepared for me, which was Thomas Robertson of Westmorland;
 who was made willing to leave his dear wife and tender babes,
-to go with me into the lord`'s harvest.`"
+to go with me into the Lord`'s harvest.`"
 In _Letters, etc., of Early Friends,_ p. 226,
 is a letter from Thomas Robertson to Margaret Fell, under date 1655.]
 and the widow Garland, who has many small children;
