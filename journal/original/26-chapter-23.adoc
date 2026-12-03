@@ -120,7 +120,7 @@ They whipped some masters of ships that were not Friends,
 only for bringing Friends thither.
 And at that very time, while they were persecuting Friends in this barbarous manner,
 the Indians slew threescore of their men, took one of their captains,
-and flayed the skin off his head while he was alive, and earned it away in triumph;
+and flayed the skin off his head while he was alive, and carried it away in triumph;
 so that the sober people said "`the judgments of God came upon them
 for persecuting the Quakers;`" but the blind dark priests said,
 "`it was because they did not persecute them enough.`"^
@@ -202,7 +202,7 @@ where they again showed their envy, and were made manifest to the upright-hearte
 
 After I had visited Friends in that upper side of Buckinghamshire,
 I called upon Friends at Henley in Oxfordshire,
-and afterwards went by Corsham to Heading, where I was at meeting on First-day,
+and afterwards went by Corsham to Reading, where I was at meeting on First-day,
 and in the evening had a large meeting with Friends.
 Next day there being another meeting about settling a women`'s meeting,
 some of them that had let in the spirit of division, fell into jangling,
@@ -277,12 +277,12 @@ and Friends rejoiced greatly to see me there again.
 Here I stayed several days, and had many very precious meetings in the city,
 and much service amongst Friends.
 After which, I had meetings at Pershore and Evesham;
-and then struck to Kagley in Warwickshire, to visit the Lady Conway,^
+and then struck to Ragley in Warwickshire, to visit the Lady Conway,^
 footnote:[Lady Conway was a person of great piety, and a favourer of Friends.
 In a letter to the learned and excellent Dr. Henry More, who was her particular friend,
 she thus expresses herself concerning them:--
 {footnote-paragraph-split}
-Your conversation with them (the Friends) at London might be,
+"`Your conversation with them (the Friends) at London might be,
 as you express it, charitably intended,
 like that of a physician frequenting his patients for
 the increase or confirmation of their health;
@@ -299,7 +299,7 @@ and Armscott (whence I was sent prisoner to Worcester in 1673),
 and thence passed into Oxfordshire, visiting Friends, and having meetings at Sibford,
 North Newton, Banbury, Adderbury, etc.
 Then visiting Friends through Buckinghamshire, at Long-crendon, Ilmere, Mendle, Weston,
-Cholsberry, Chesham, etc., I came to Isaac Penington`'s, where I stayed a fewdays;
+Cholsberry, Chesham, etc., I came to Isaac Penington`'s, where I stayed a few days;
 and then turning into Hertfordshire, visited Friends at Charlewood, Watford, Hempstead,
 and Market-street, at which places I had meetings with Friends.
 From Market-Street I went in the morning to Luton in Bedfordshire, to see John Crook,
@@ -337,7 +337,7 @@ which sought to make rents and divisions amongst the Lord`'s people;
 but not one mouth was opened amongst us in its defence, or on its behalf.
 Good and comfortable accounts also we had, for the most part,
 from Friends in other countries; of which I find a brief account in a letter,
-which soon after I wrote to my wife, the copy whereof here follows;--
+which soon after I wrote to my wife, the copy whereof here follows:--
 
 [.salutation]
 "`Dear Heart,
@@ -379,7 +379,7 @@ London, the 26th of the 3rd Month, 1678.
 The letter to the King of Poland mentioned is as follows:--
 
 [.blurb]
-=== "`To Johannes III. King of Poland, etc.
+=== To Johannes III. King of Poland, etc.
 
 [.salutation]
 "`O King!`"
@@ -468,7 +468,7 @@ that God never planted his church with violence of blood.`'
 And furthermore he said, '`it was usually the condition of Christians to be persecuted,
 but not to persecute.`'
 
-"`King Charles said, in his prayer to God,
+"`King Charles, in his _Eikon Basilike,_ page 61, said, in his prayer to God,
 '`Thou seest how much cruelty amongst Christians is acted under the colour of religion;
 as if we could not be Christians unless we crucified one another.`'
 
@@ -506,7 +506,7 @@ their power against them that would not hear their doctrine,
 nor obey their words?
 I know certainly,`' said he, '`that where a magistrate shall banish with the sword,
 there is not the right knowledge, spiritual word, nor church of Christ; it is,
-Invocare brachinm seculare (to invoke the secular arm).`'
+Invocare brachium seculare (to invoke the secular arm).`'
 
 "`'`It is not Christian-like, but tyrannical (said D. Philipson),
 to banish and persecute people about faith and religion;
@@ -517,10 +517,10 @@ who resisted the Holy Ghost.`'
 they cannot therefore hurt our salvation; they afflict us much with prisons,
 but they do not thereby separate us from God.`'--In de Krydges wrede, fol. 63.
 
-"`Lucernns said, '`He that commandeth anything, wherewith he bindeth the conscience,
+"`Lucernus said, '`He that commandeth anything, wherewith he bindeth the conscience,
 this is an antichrist.`'--In de Bemise Disp. fol. 71.
 
-"`Irenffius affirmed, '`that all forcing of conscience,
+"`Irenaeus affirmed, '`that all forcing of conscience,
 though it was but a forbidding of the exercise which is
 esteemed by one or another to be necessary to salvation,
 is in no wise right nor fitting.`'
@@ -528,7 +528,7 @@ He also affirmed,
 '`that through the diversity of religions the kingdom
 should not be brought into any disturbance.`'
 
-"`Constuntins, the emperor, said,
+"`Constantius, the emperor, said,
 '`That it was enough that he preserved the unity of the faith,
 that he might be excusable before the judgment seat of God;
 and that he would leave every one to his own understanding,
@@ -561,14 +561,14 @@ or compelled to anything contrary to their consciences;
 for they shall have the free exercise of their religion, etc.`'--
 +++[+++Vid. Chron. Van de Underg. 2. deel, p. 1514.]
 
-"`Ennins said, '`Wisdom is driven out when the matter is acted by force.
+"`Ennius said, '`Wisdom is driven out when the matter is acted by force.
 And therefore the best of men, and most glorious of princes,
 were always ready to give toleration.`'
 
 "`Eusebius, in his second book of the life of Constantine,
 reports these words of the emperor: '`Let them which err,
 with joy receive the like fruition of peace and quietness with the faithful;
-with the restoring of communication and society
+sith the restoring of communication and society
 may bring them into the right way of truth;
 let none give molestation to any; let every one do as he determines in his mind.
 And indeed, there is great reason for princes to give toleration to disagreeing persons,
@@ -595,7 +595,7 @@ the Catholics and Novatians had churches indifferently permitted, even in Rome i
 "`And Paul preached the kingdom of God,
 teaching those things which concerned the Lord Jesus Christ, with all confidence;
 and no man forbade him:
-and this he did for the space of two years in his own hired house at Home,
+and this he did for the space of two years in his own hired house at Rome,
 and received all that came to him.
 
 "`Now, O king,
@@ -629,7 +629,7 @@ which are not only for the Christian religion,
 but against all persecution for religion.`"
 
 [.blurb]
-=== "`Dear Peter Hendricks, John Claus, J. Rawlins, and all the rest of Friends in Amsterdam, Friesland, and Rotterdam, to whom is my love in the Seed of life, that is over all.
+=== Dear Peter Hendricks, John Claus, J. Rawlins, and all the rest of Friends in Amsterdam, Friesland, and Rotterdam, to whom is my love in the Seed of life, that is over all.
 
 "`I received your letter with one from Dantzic: I have written something directed to you,
 to the King of Poland, which you may translate into High Dutch,
@@ -1058,7 +1058,9 @@ and heads under the whole heaven.
 And the faith that Christ is the author of, the worship that he hath set up,
 and his fellowship in the gospel, are above all historical faiths,
 and the faiths that men have made,
-together with their worships and fellowships under the whole heaven.`"And now,
+together with their worships and fellowships under the whole heaven.
+
+"`And now,
 dear Friends, keep your men`'s and women`'s meetings in the power of God, the gospel,
 the authority of them, which brings life and immortality to light in you;
 and this gospel, the power of God, will preserve you in life, and in immortality,
@@ -1172,7 +1174,7 @@ all may serve and worship the pure God in Spirit and in truth,
 which is over all the worships that are out of God`'s Spirit and his truth.
 In this Spirit ye will all have a spiritual unity and fellowship,
 over all the fellowships of the unclean spirits which are out of truth in the world.
-By this holy Spirit all your hearts, minds, and souls, may be knit together to Christ,
+By this Holy Spirit all your hearts, minds, and souls, may be knit together to Christ,
 from whence it comes; and by the grace and truth which came by Jesus Christ,
 which all should be under the teachings of in the new covenant, and not under the law,
 as the outward Jews were in the old covenant--by
@@ -1388,7 +1390,7 @@ and that ye may bring forth fruits to his praise. Amen.`"
 G+++.+++ F.
 
 [.signed-section-context-close]
-Swarthmore, the 30th of the 10th Month, 1079.
+Swarthmore, the 30th of the 10th Month, 1679.
 
 About the latter end of this year I was moved of the Lord to travel into the South again.
 I set forward in the beginning of the first month, 1679-80;

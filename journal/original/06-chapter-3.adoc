@@ -12,12 +12,14 @@
 * his mittimus to Derby prison
 * writes to the priests of Derby against preaching for hire, etc.
 * also against persecution
-* to Barton and Bennet, justices, on the same subject-to Justice Bennet against covetousness
+* to Barton and Bennet, justices, on the same subject
+* to Justice Bennet against covetousness
 * to Justice Barton, a preacher and a persecutor
 * to the mayor of Derby against persecution and oppression
 * to the court of Derby against oaths and oppression
 * to the bell-ringers of Derby against vanities and worldly pleasures
-* his jailer is convinced-Justice Bennet first gives Friends the name of Quakers in derision
+* his jailer is convinced
+* Justice Bennet first gives Friends the name of Quakers in derision
 * writes to Friends and others, to open their understandings, and to direct them to their true Teacher within themselves
 * to the convinced people, directing them to internal silence and to true obedience
 * an encouragement to the faithful
@@ -341,7 +343,7 @@ without bail or mainprize,
 or until they shall find sufficient security to be of good behaviour,
 or be thence delivered by order from ourselves.
 Hereof you are not to fail.
-Given under our hands and peals this 30th day of October, 1650.
+Given under our hands and seals this 30th day of October, 1650.
 
 [.signed-section-signature]
 Ger. Bennet,
@@ -451,7 +453,7 @@ Had you the power of God, ye would not persecute the good way.
 He that spoke of the good way was set in the stocks.
 The people cried, '`Away with him to the stocks,`' for speaking the truth.
 Ah! foolish people, who have eyes and see not, ears and hear not,
-without understanding!`' Fear ye not me,`' saith the Lord,
+without understanding! '`Fear ye not me,`' saith the Lord,
 '`and will ye not tremble at my presence?`' O your pride
 and abominations are odious in the eyes of God!
 You that are preachers have the chief place in the assemblies,
@@ -688,9 +690,9 @@ to have me escape, to ease them of their plague; but I told him I was not of tha
 This jailer had a sister, a sickly young woman.
 She came up into my chamber to visit me; and after she had stayed some time,
 and I had spoken the words of truth to her, she went down,
-and told them that we were an innocent people, and did none any hurt,
+and told them that "`we were an innocent people, and did none any hurt,
 but did good to all,
-even to them that hated us and she desired them to use kindness towards me.
+even to them that hated us;`" and she desired them to use kindness towards me.
 
 [.offset]
 As my restraint prevented my travelling about,
@@ -723,7 +725,7 @@ else you will not grow up in the faith, nor in the life of Christ,
 where the love of God is received.
 Now love begetteth love, its own nature and image: and when mercy and truth meet,
 what joy there is!
-Mercy triumphs in judgment; and love and mercy bear the judgment,
+Mercy triumphs in judgment; and love and mercy bear the judgment
 of the world in patience.
 That which cannot bear the world`'s judgment is not the love of God;
 for love beareth all things, and is above the world`'s judgment;
@@ -782,7 +784,7 @@ who art worthy of all glory!`' For the Lord, who created all,
 and gives life and strength to all, is over all, and merciful to all.
 '`So thou, who hast made all, and art over all, to thee be all glory!
 In thee is my strength, my refreshment, and life, my joy and my gladness,
-my rejoicing and glorying forevermore!^
+my rejoicing and glorying forevermore!`'^
 footnote:[How vain are bonds and imprisonments, or any other human infliction,
 to the soul thus magnifying the Lord in a strain of thanksgiving, affectingly fervent.
 To the soul that can thus rejoice in God, its Saviour, there is but one language,

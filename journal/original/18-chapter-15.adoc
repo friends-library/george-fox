@@ -55,8 +55,8 @@ Then he came to me again, and said,
 "`I must go along with him to the town;`" and he carried himself pretty civilly,
 bidding the soldiers bring the rest after.
 As we walked, I asked him,
-"`why they did thus for I had not seen so much to do a great
-while,`" and I bid him be civil to his peaceable neighbours.
+"`why they did thus;`"
+for I had not seen so much to do a great while, and I bid him be civil to his peaceable neighbours.
 When we were come to the town, they had us to an inn that was the jailer`'s house;
 and after a while the mayor of the town, and this captain, and the lieutenant,
 who were justices, came together and examined me,
@@ -158,7 +158,7 @@ For "`whereas before they were wealthy men, after this their estates wasted away
 and John Line, the constable,
 who was not only very forward in putting on the soldiers to take Friends,
 but also carried those that were taken to prison,
-and took a false oath against him at the assize,
+and took a false oath against them at the assize,
 upon which they were fined and continued prisoners, was a sad spectacle to behold.
 For his flesh rotting away while he lived, he died in a very miserable condition,
 wishing he had never meddled with the Quakers,
@@ -506,7 +506,7 @@ Thus by the good hand and disposing Providence of the Lord, I escaped their snar
 I went from John Blakelin`'s with Leonard Fell to Strickland-head,
 where on First-day we had a very precious meeting on the common.
 That night we stayed amongst Friends there, and next day passed into Northumberland.
-After the justices had heard of this meeting at Stricklandhead, they made search for me;
+After the justices had heard of this meeting at Strickland-head, they made search for me;
 but by the good hand of the Lord, I escaped them again,
 though there were some very wicked justices.
 We went to Hugh Hutchinson`'s house in Northumberland, a Friend in the ministry,
@@ -549,7 +549,7 @@ and so all our meetings were at that time quiet.
 
 From Pardshaw-Crag we went into Westmorland, calling on the way upon Hugh Tickell,^
 footnote:[Hugh Tickell was born in Cumberland about the year 1610.
-Being convinced by George Fox when he first visited Cumberland in 1633,
+Being convinced by George Fox when he first visited Cumberland in 1653,
 he gave up his house for meetings, and entertained the Lord`'s messengers.
 He became a faithful and eminent minister,
 travelling up and down in the service of the Gospel, suffering much for it,
@@ -692,7 +692,7 @@ that was the way I heard of it; but I never heard of any such thing in the south
 nor till I came into the north.
 And as for knowing any in the plot, I was as a child in that, for I knew none of them.
 Then said they, "`why would you write against it,
-if you did not know some that were in it.`"
+if you did not know some that were in it?`"
 I said, "`my reason was,
 because you are so forward to mash the innocent and guilty together,
 therefore I wrote against it to clear the truth from such things,
@@ -1005,7 +1005,7 @@ I replied, "`That which thou hast done has been against the command of Christ.`"
 So I was taken to the jail again, and kept prisoner till the next assizes.
 
 Some time before this assize,
-Margaret Fell was sent prisoner to Lancaster jail by Fleming Kirby, and Preston,
+Margaret Fell was sent prisoner to Lancaster jail by Fleming, Kirby, and Preston,
 justices; and at the assize the oath was tendered to her also,
 and she was again committed to prison, to lie till the next assize.
 
@@ -1197,7 +1197,7 @@ and thou dost not know how soon there may be a cry in thy own family,
 as the cry is amongst thy neighbours,
 of the fatherless and widows that are made so through thee.
 But the Quakers can and do say, '`the Lord forgive thee,
-and lay not these things to thy charge, if it be his will.`"^
+and lay not these things to thy charge, if it be his will.`'`"^
 footnote:[We cannot be surprised at the hard language sometimes used by the early
 Friends in protesting against the unchristian conduct of their persecutors.
 The rapacity of their enemies in the early periods of
@@ -1209,7 +1209,7 @@ terminated in death.
 {footnote-paragraph-split}
 It has already been stated
 that at one time there were 4500 Quakers in prison in England and Wales at one time.
-In 1622, twenty died in different prisons in London,
+In 1662, twenty died in different prisons in London,
 and seven more after their liberation, from ill treatment.
 In 1664, twenty-five died, and in 1665, fifty-two more.
 The number which perished in this way, throughout the whole kingdom,
@@ -1379,7 +1379,7 @@ nor Solomon, when he caused him to be put to death, give him any reproachful lan
 or so much as call him sirrah; 2 Sam. 16. and 1 Kings 2.
 
 "`Read the prophecies of Isaiah and Micah, Jeremiah, Ezekiel,
-and the Test of the prophets, who prophesied to several people, and against rulers,
+and the rest of the prophets, who prophesied to several people, and against rulers,
 kings, and magistrates; yet where can it be found,
 that they had any bad language given them, as sirrah, or the like,
 by any ruler either of the Jews or heathens?
@@ -1405,8 +1405,8 @@ as many give now, who call those rulers heathens, but themselves Christians.
 "`If ye look into the New Testament, in the parable of the wedding supper, the king,
 that came to view his guests,
 did not say unto him that was found without a wedding-garment, '`Sirrah,
-how earnest thou in hither?`'
-But, '`Friend, how earnest thou in hither?`' etc.,
+how camest thou in hither?`'
+But, '`Friend, how camest thou in hither?`' etc.,
 though he was one that was to be bound hand and foot, and cast into outer darkness, Matt. 22.
 Nay, when Judas had betrayed his master, Christ Jesus, the Lord of life,
 and had sold him to the priests, Christ did not call him sirrah,
@@ -1863,7 +1863,7 @@ they plucked the book out of my hand again; and the judge said,
 "`Nay, but we will imprison George Fox.`"
 Yet this got abroad over all the country as a by-word,
 "`that they gave me a book to swear on,
-that commanded me '`not to swear at all and that the Bible was at liberty,
+that commanded me '`not to swear at all;`' and that the Bible was at liberty,
 and I in prison for doing as the Bible said.`"
 Now when the judge still urged me to swear, I told him, "`I never took oath, covenant,
 or engagement in my life,
@@ -1887,8 +1887,8 @@ for '`the whole world lies in wickedness;`' but bring out your spiritual men,
 as ye call them, to convince me.`"
 Then both the sheriff and the judge said, "`the angel swore in the Revelations.`"
 I replied, "`when God bringeth in his first-begotten Son into the world, he saith,
-'`Let all the angels of God worship Him;`' and He saith,`'
-swear not at all.`'`" "`Nay,`" said the judge,
+'`Let all the angels of God worship Him;`' and He saith,
+'`swear not at all.`'`" "`Nay,`" said the judge,
 "`I will not dispute.`"
 Then I spoke to the jury, telling them,
 "`it was for Christ`'s sake that I could not swear,
@@ -2124,7 +2124,7 @@ and with it they brought a letter from the Earl of Anglesea, wherein was written
 I deserved no clemency or mercy;`" yet the greatest matter they had against me was,
 because I could not disobey the command of Christ, and swear.
 
-When they had prepared for my removal, the under-sheriff and the head-sheriffs man,
+When they had prepared for my removal, the under-sheriff and the head-sheriff`'s man,
 with some bailiffs, came and fetched me out of the castle,
 when I was so weak with lying in that cold, wet, and smoky prison,
 that I could hardly go or stand.
@@ -2229,7 +2229,7 @@ I got a little elecampane beer, and I heard one of the soldiers say to the other
 that they would play me a trick, for they would send for me up to the deputy-governor,
 and in the meantime drink my strong beer out; and so they did.
 When I came back, one of the soldiers came to me in a jeer,
-and asked-me for some strong beer.
+and asked me for some strong beer.
 I told him they had played their pretty trick; and so I took no further notice of it.
 But inasmuch as they kept me so very strait,
 not giving liberty for Friends to come to me,
@@ -2530,7 +2530,7 @@ Thus he was conquered without a blow.
 After a while he took the oath, gave bond, and got out of prison;
 and not long after the Lord cut him off.
 
-There were great imprisoments in this, and the former year,
+There were great imprisonments in this, and the former year,
 while I was prisoner at Lancaster and Scarborough.
 At London many Friends were crowded into Newgate,
 and other prisons, where the sickness was; and many died in prison.^
@@ -2539,7 +2539,7 @@ The state of the city during this dreadful visitation seems to have been most de
 The following striking description is from _Ellis`'s Original Letters in the British Museum._
 The letter is one addressed to Dr. Sancroft from J. Tillison, dated Sept. 14, 1665:--
 {footnote-paragraph-split}
-The desolation of the city is very great.
+"`The desolation of the city is very great.
 That heart is either of steel or stone, that will not lament this sad visitation,
 and will not bleed for those unutterable woes!
 What eye would not weep to see so many habitations uninhabited--the
