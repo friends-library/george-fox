@@ -214,7 +214,7 @@ Bednal Green, near London, the 4th month, 1686.
 === Epistle 398.
 
 [.blurb]
-==== To All the Holy Women That Trust in God, and Do Profess Godliness With Good Works, According to the Apostles`' Doctrine, in This Age, for Them to Read Over and Put in Practice.
+==== To all the holy women that trust in God, and do profess godliness with good works, according to the apostles`' doctrine, in this age, for them to read over and put in practice.
 
 [.salutation]
 Friends,
@@ -373,7 +373,7 @@ The 9th of the 5th month, 1686.
 === Epistle 399.
 
 [.blurb]
-==== An Epistle for Them That Are Learned in Christ, to Read and Understand.
+==== An epistle for them that are learned in Christ, to read and understand.
 
 The Lord saith, "`In this mountain shall the Lord of hosts make unto all people a feast of fat
 things,`" &c.
